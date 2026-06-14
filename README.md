@@ -6,7 +6,7 @@ PC-98エミュレータ用のフォント画像 `FONT.BMP` を、TrueTypeフォ�
 
 ## ファイル
 
-- `FONT.BMP` - 入力するPC-98エミュレータ用フォントBMP
+- `FONT.BMP` - 入力するPC-98エミュレータ用フォントBMP。このリポジトリには同梱していないため、自分で用意してください。
 - `convert_pc98bmp_to_ttf.py` - `FONT.BMP` からTTFを生成するスクリプト
 - `normalize_font_with_fonttools.py` - fontToolsでTTFを正規化するスクリプト
 - `requirements.txt` - Python依存パッケージ
@@ -22,7 +22,7 @@ python -m venv venv
 
 ## フォント生成
 
-`FONT.BMP` から元TTFを生成します。
+用意した `FONT.BMP` から元TTFを生成します。
 
 ```powershell
 .\venv\Scripts\python.exe convert_pc98bmp_to_ttf.py
